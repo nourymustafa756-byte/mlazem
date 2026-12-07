@@ -2,15 +2,12 @@ html, body { margin: 0; min-height: 100%; }
 body { background: #f4efec; }
 .noor-wrap { max-width: 1040px; margin: 0 auto; padding: 14px; box-sizing: border-box; }
 @media (min-width: 768px) { .noor-wrap { padding: 28px 20px; } }
-@font-face { font-family: 'NoorSans'; src: url('./fonts/NotoSansArabic-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: 'NoorSans'; src: url('./fonts/NotoSansArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: 'NoorNaskh'; src: url('./fonts/NotoNaskhArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
 
 html, body, #root { margin: 0; min-height: 100%; }
 body { background: #f4efec; }
 
 .noor-page {
-    font-family: 'NoorSans', 'Noto Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-family: 'Calibri', 'Carlito', sans-serif;
     color: #3e2e35;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -84,7 +81,7 @@ body { background: #f4efec; }
 .noor-name {
     margin: 0 0 8px;
     text-wrap: balance;
-    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-family: 'Calibri', 'Carlito', sans-serif;
     font-weight: 600;
     font-size: 29px;
     line-height: 1.4;
@@ -139,7 +136,7 @@ body { background: #f4efec; }
     align-items: center;
     gap: 10px;
     margin: 0 0 12px;
-    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-family: 'Calibri', 'Carlito', sans-serif;
     font-weight: 600;
     font-size: 21px;
     line-height: 1.5;
@@ -260,7 +257,7 @@ body { background: #f4efec; }
 
 .noor-pack-title {
     margin: 0 0 4px;
-    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-family: 'Calibri', 'Carlito', sans-serif;
     font-weight: 600;
     font-size: 19px;
     line-height: 1.6;
@@ -339,7 +336,7 @@ body { background: #f4efec; }
 
 .noor-h1 {
     margin: 0 0 6px;
-    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-family: 'Calibri', 'Carlito', sans-serif;
     font-weight: 600;
     font-size: 26px;
     line-height: 1.45;
@@ -420,7 +417,7 @@ body { background: #f4efec; }
     color: #5c2b45;
 }
 
-.noor-item--featured .noor-item-title { font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif; font-size: 19px; }
+.noor-item--featured .noor-item-title { font-family: 'Calibri', 'Carlito', sans-serif; font-size: 19px; }
 
 .noor-item-meta { margin: 0; font-size: 12.5px; line-height: 1.8; color: #7b6a72; }
 
