@@ -1,0 +1,583 @@
+html, body { margin: 0; min-height: 100%; }
+body { background: #f4efec; }
+.noor-wrap { max-width: 1040px; margin: 0 auto; padding: 14px; box-sizing: border-box; }
+@media (min-width: 768px) { .noor-wrap { padding: 28px 20px; } }
+@font-face { font-family: 'NoorSans'; src: url('./fonts/NotoSansArabic-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'NoorSans'; src: url('./fonts/NotoSansArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'NoorNaskh'; src: url('./fonts/NotoNaskhArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #f4efec; }
+
+.noor-page {
+    font-family: 'NoorSans', 'Noto Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color: #3e2e35;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.noor-sheet {
+    background: #fbf6ee;
+    border: 2px dotted #dcc7ba;
+    border-radius: 22px;
+    padding: 18px 16px 24px;
+}
+
+.noor-icon {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 auto;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* nav */
+.noor-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 22px;
+    padding: 4px;
+    border: 1px dotted #dcc7ba;
+    border-radius: 999px;
+    background: #fffdf9;
+}
+
+.noor-nav a {
+    flex: 1 1 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 8px 10px;
+    border-radius: 999px;
+    color: #8a5a72;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+}
+
+.noor-nav a[aria-current="page"] { background: #5c2b45; color: #fff7ef; }
+
+/* hero */
+.noor-eyebrow {
+    display: inline-block;
+    margin: 0 0 14px;
+    padding: 6px 14px;
+    border: 1px dotted #cdb3a6;
+    border-radius: 999px;
+    background: #fffdf9;
+    color: #8a5a72;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.noor-name {
+    margin: 0 0 8px;
+    text-wrap: balance;
+    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-weight: 600;
+    font-size: 29px;
+    line-height: 1.4;
+    color: #5c2b45;
+}
+
+.noor-role {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.9;
+    color: #7a3f5c;
+}
+
+.noor-role-line { display: block; }
+
+.noor-intro {
+    margin: 0 0 18px;
+    max-width: 64ch;
+    font-size: 15px;
+    line-height: 2;
+    color: #4a3a41;
+}
+
+.noor-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: #5c2b45;
+    color: #fff7ef;
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(92, 43, 69, 0.16);
+}
+
+.noor-cta:hover { background: #4b2138; }
+.noor-cta .noor-icon { color: #f6d9c9; }
+.noor-cta-number { font-weight: 600; letter-spacing: 0.02em; }
+
+/* sections */
+.noor-section { margin-top: 28px; }
+
+.noor-h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 1.5;
+    color: #5c2b45;
+}
+
+.noor-h2::after {
+    content: '';
+    flex: 1 1 auto;
+    height: 0;
+    border-top: 2px dotted #dcc7ba;
+}
+
+.noor-kicker {
+    margin: 0 0 2px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #8a5a72;
+}
+
+.noor-section-note {
+    margin: 0 0 14px;
+    font-size: 13.5px;
+    line-height: 1.9;
+    color: #6b5c63;
+}
+
+/* subject cards */
+.noor-cards { display: grid; gap: 12px; }
+
+.noor-card {
+    padding: 16px 16px 16px;
+    border: 1px dotted #d8c3b6;
+    border-radius: 18px;
+}
+
+.noor-card--mint { background: #eef4ee; }
+.noor-card--lilac { background: #f1ebf7; }
+.noor-card--blush { background: #fbece6; }
+
+.noor-card-kicker { margin: 0 0 8px; color: #7a3f5c; }
+.noor-card-kicker .noor-icon { width: 22px; height: 22px; }
+
+.noor-card-title {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+    color: #5c2b45;
+}
+
+.noor-card-detail { margin: 0; font-size: 14px; line-height: 1.95; color: #54444b; }
+
+.noor-card-links { display: flex; flex-direction: column; gap: 2px; margin: 12px 0 0; }
+
+.noor-card-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 44px;
+    padding-top: 8px;
+    border-top: 1px dotted #cbb6a9;
+    color: #5c2b45;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.noor-card-link::after { content: '←'; font-size: 15px; color: #8a5a72; }
+.noor-card-link:hover { color: #4b2138; }
+
+.noor-place {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 0;
+    padding: 12px 14px;
+    border: 1px dotted #d8c3b6;
+    border-radius: 16px;
+    background: #fffdf9;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #54444b;
+}
+
+/* ملزمات navigation cards */
+.noor-packs { display: grid; gap: 12px; }
+
+.noor-pack {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    border: 1px dotted #d8c3b6;
+    border-radius: 18px;
+    background: #fffdf9;
+    color: inherit;
+    text-decoration: none;
+}
+
+.noor-pack--mint { background: #eef4ee; }
+.noor-pack--blush { background: #fbece6; }
+.noor-pack:hover { border-color: #c8ad9d; }
+
+.noor-pack-kicker {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #8a5a72;
+}
+
+.noor-pack-kicker .noor-icon { width: 17px; height: 17px; }
+
+.noor-pack-title {
+    margin: 0 0 4px;
+    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #5c2b45;
+}
+
+.noor-pack-grade { margin: 0; font-size: 13.5px; line-height: 1.8; color: #6b5c63; }
+
+.noor-pack-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dotted #cbb6a9;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #5c2b45;
+}
+
+.noor-pack-open .noor-icon { width: 16px; height: 16px; }
+
+/* prices */
+.noor-prices { margin: 0; padding: 0; display: grid; gap: 0; }
+
+.noor-prices--wide {
+    margin-top: 14px;
+    padding: 4px 14px;
+    border: 1px dotted #d8c3b6;
+    border-radius: 16px;
+    background: #fffdf9;
+}
+
+.noor-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 0;
+}
+
+.noor-prices--wide .noor-price + .noor-price { border-top: 1px dotted #e0d0c4; }
+
+.noor-price-label { margin: 0; font-size: 13.5px; color: #6b5c63; }
+
+.noor-price-value {
+    margin: 0;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5c2b45;
+    white-space: nowrap;
+}
+
+.noor-price-num { font-size: 18px; }
+
+/* subject page head */
+.noor-pagehead { margin: 0 0 18px; }
+
+.noor-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    margin: 0 0 6px;
+    color: #8a5a72;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.noor-back:hover { color: #5c2b45; }
+.noor-back .noor-icon { width: 17px; height: 17px; }
+
+.noor-h1 {
+    margin: 0 0 6px;
+    font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.45;
+    color: #5c2b45;
+}
+
+.noor-pagehead .noor-role { margin-bottom: 12px; }
+.noor-pagehead .noor-intro { margin-bottom: 0; }
+
+/* price card */
+.noor-pricecard {
+    margin: 0 0 4px;
+    padding: 14px 16px;
+    border: 1px dotted #cbb6a9;
+    border-radius: 18px;
+    background: #eef4ee;
+}
+
+.noor-pricecard-label {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #8a5a72;
+}
+
+.noor-pricecard-rows { margin: 0 0 8px; padding: 0; }
+
+.noor-pricecard-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 5px 0;
+}
+
+.noor-pricecard-row dt { margin: 0; font-size: 14px; color: #54444b; }
+.noor-pricecard-row dd { margin: 0; font-size: 15.5px; font-weight: 600; color: #5c2b45; white-space: nowrap; }
+
+.noor-pricecard-note { margin: 0; font-size: 13px; line-height: 1.8; color: #6b5c63; }
+
+/* booklet cards */
+.noor-items { display: grid; gap: 10px; margin-top: 10px; }
+
+.noor-item {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 15px 15px;
+    border: 1px dotted #d8c3b6;
+    border-radius: 18px;
+    background: #fffdf9;
+}
+
+.noor-item--featured {
+    margin-bottom: 10px;
+    border-color: #bfa795;
+    background: #fbece6;
+}
+
+.noor-item-kicker {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #8a5a72;
+}
+
+.noor-item-kicker .noor-icon { width: 16px; height: 16px; }
+
+.noor-item-title {
+    margin: 0 0 4px;
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.75;
+    color: #5c2b45;
+}
+
+.noor-item--featured .noor-item-title { font-family: 'NoorNaskh', 'Noto Naskh Arabic', serif; font-size: 19px; }
+
+.noor-item-meta { margin: 0; font-size: 12.5px; line-height: 1.8; color: #7b6a72; }
+
+.noor-item-note {
+    margin: 8px 0 0;
+    font-size: 13.5px;
+    line-height: 1.9;
+    color: #54444b;
+}
+
+.noor-item-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: auto 0 0;
+    padding-top: 12px;
+}
+
+.noor-item-prices { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; }
+
+.noor-item-price { display: inline-flex; align-items: baseline; gap: 5px; }
+.noor-item-price dt { margin: 0; font-size: 12px; color: #7b6a72; }
+.noor-item-price dd { margin: 0; font-size: 14px; font-weight: 600; color: #5c2b45; }
+
+.noor-open {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: #5c2b45;
+    color: #fff7ef;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+}
+
+.noor-open:hover { background: #4b2138; }
+.noor-item-actions { display: flex; flex-direction: column; gap: 8px; }
+
+.noor-preview {
+    display: inline-flex;
+    font-family: inherit;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 1px solid #d8bdad;
+    border-radius: 999px;
+    background: #fffdf9;
+    color: #5c2b45;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.noor-preview:hover { background: #fdf1e7; }
+.noor-preview .noor-icon { width: 16px; height: 16px; color: #8a5b6e; }
+.noor-rest { margin: 0; font-size: 12px; line-height: 1.8; color: #7b6a72; text-align: center; }
+
+.noor-preview-pages {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 2px 0 4px;
+    padding: 10px;
+    border: 1px dotted #d8bdad;
+    border-radius: 16px;
+    background: #fffdf9;
+}
+
+.noor-preview-pages img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #e8d8cc; }
+.noor-preview-cap { margin: 0; font-size: 12px; line-height: 1.8; color: #7b6a72; text-align: center; }
+
+.noor-open .noor-icon { color: #f6d9c9; }
+
+/* order block */
+.noor-order {
+    margin-top: 26px;
+    padding: 16px;
+    border: 1px dotted #cbb6a9;
+    border-radius: 18px;
+    background: #fffdf9;
+    text-align: center;
+}
+
+.noor-order-label { margin: 0 0 12px; font-size: 14px; line-height: 1.9; color: #54444b; }
+.noor-order .noor-cta { max-width: 420px; margin: 0 auto; }
+
+/* foot */
+.noor-foot {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 2px dotted #dcc7ba;
+    text-align: center;
+}
+
+.noor-foot-label { margin: 0 0 12px; font-size: 13.5px; line-height: 1.8; color: #6b5c63; }
+.noor-cta--compact { max-width: 380px; margin: 0 auto; }
+
+.noor-foot-phone {
+    margin: 10px 0 0;
+    font-size: 13.5px;
+    color: #7b6a72;
+    direction: ltr;
+    letter-spacing: 0.08em;
+}
+
+.noor-updated { margin: 18px 0 0; font-size: 12px; line-height: 1.8; color: #8d7f85; text-align: center; }
+
+@media (min-width: 768px) {
+    .noor-sheet { padding: 30px 38px 34px; border-radius: 26px; }
+    .noor-nav { width: auto; display: inline-flex; justify-content: flex-start; padding: 5px; }
+    .noor-nav a { flex: 0 0 auto; min-height: 42px; padding: 9px 18px; font-size: 13.5px; }
+    .noor-eyebrow { font-size: 13px; margin-bottom: 18px; }
+    .noor-name { font-size: 40px; line-height: 1.35; margin-bottom: 10px; }
+    .noor-role { font-size: 15.5px; margin-bottom: 16px; }
+    .noor-intro { font-size: 16.5px; line-height: 2.05; margin-bottom: 22px; }
+    .noor-cta { min-height: 56px; font-size: 16px; width: fit-content; }
+    .noor-hero .noor-cta { width: fit-content; }
+    .noor-section { margin-top: 36px; }
+    .noor-h2 { font-size: 23px; }
+    .noor-cards { grid-template-columns: 1fr 1fr; gap: 16px; }
+    .noor-packs { grid-template-columns: 1fr 1fr; gap: 16px; }
+    .noor-card { padding: 20px 20px 18px; }
+    .noor-card-title { font-size: 17px; }
+    .noor-card-detail { font-size: 14.5px; }
+    .noor-pack { padding: 18px 20px 18px; }
+    .noor-prices--wide { max-width: 420px; }
+    .noor-h1 { font-size: 32px; }
+    .noor-pricecard { padding: 16px 20px; max-width: 560px; }
+    .noor-items { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .noor-item { padding: 18px 18px 18px; }
+    .noor-item--featured { display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 28px; }
+    .noor-item--featured .noor-item-top,
+    .noor-item--featured .noor-item-note { grid-column: 1; max-width: 58ch; }
+    .noor-item--featured .noor-item-foot { grid-column: 2; grid-row: 1 / span 2; flex-direction: column; align-items: stretch; justify-content: flex-start; padding-top: 0; gap: 12px; }
+    .noor-item--featured .noor-item-prices { justify-content: flex-end; }
+    .noor-item--featured .noor-item-note { grid-row: 2; align-self: start; }
+    .noor-item-foot { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 10px; }
+    .noor-item-actions { flex: 0 0 auto; align-items: stretch; }
+    .noor-item--featured .noor-item-actions { min-width: 252px; }
+    .noor-open { width: auto; flex: 0 0 auto; }
+    .noor-preview { width: auto; }
+    .noor-order { padding: 20px; }
+    .noor-foot-phone { font-size: 18px; }
+}
+
+@media (max-width: 380px) {
+    .noor-nav { gap: 2px; padding: 3px; }
+    .noor-nav a { font-size: 11.5px; padding: 6px 5px; min-height: 38px; }
+    .noor-cta { font-size: 14.5px; padding: 10px 14px; gap: 8px; }
+    .noor-open { font-size: 13.5px; }
+}
