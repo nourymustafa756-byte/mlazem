@@ -204,3 +204,21 @@ ol.steps li::before{
 .cardhead{display:flex; align-items:center; justify-content:space-between; gap:10px}
 .subject .soon{position:static; display:inline-flex; align-items:center; gap:5px}
 @media (max-width:640px){ .nav a .mini{display:none} }
+
+/* ---- filters ---- */
+.panel.no-tab{padding-top:20px}
+.filters{display:grid; gap:12px; margin-top:14px}
+@media (min-width:720px){ .filters{grid-template-columns:repeat(4,1fr)} }
+.field{display:flex; flex-direction:column; gap:6px}
+.field > span{font-size:15px; font-weight:700; color:var(--plum2)}
+.field select{
+  -webkit-appearance:none; appearance:none; width:100%; min-height:52px;
+  font-family:inherit; font-size:17px; font-weight:700; color:var(--plum);
+  background-color:#fff;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236d2b45' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:left 14px center; background-size:17px;
+  border:1.5px solid #e7d3d9; border-radius:12px; padding:11px 14px 11px 42px;
+}
+.field select:focus{outline:3px solid rgba(224,121,143,.35); outline-offset:1px}
+.noresults{margin-top:14px; font-weight:700; color:var(--rose-ink); background:var(--rose); border:1.5px solid var(--rose-line); border-radius:12px; padding:10px 14px}
+.chapterblock[hidden]{display:none}
